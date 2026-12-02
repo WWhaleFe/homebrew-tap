@@ -1,6 +1,6 @@
 cask "flockswitch" do
-  version "2.5.2"
-  sha256 "d82a2beb54c6eb69ae9ccd32c4903ff7377d39d607a2433fa59dd863d4f9e6b3"
+  version "2.6.0"
+  sha256 "1c486808da8322bdf5b6ae7d60a75a4d428209c49825329fae717084eeb39131"
 
   url "https://github.com/WWhaleFe/flockswitch-mac/releases/download/v#{version}/flockswitch-macos-arm64-#{version}.zip"
   name "flockswitch"
