@@ -13,12 +13,12 @@ class Flockswitch < Formula
 
   on_linux do
     on_intel do
-      url "https://github.com/WWhaleFe/flockswitch-linux/releases/download/v2.8.0/flockswitch-linux-x86_64-2.8.0.tar.gz"
-      sha256 "3772911e6091fe51d242083564088fc6cd62751190719d654d81a0bc99bf8237"
+      url "https://github.com/WWhaleFe/flockswitch-linux/releases/download/v2.9.0/flockswitch-linux-x86_64-2.9.0.tar.gz"
+      sha256 "5d63f2d0b29ad2d3f6325bada1956b14be4bef4e4317c93dba8a3fd3e70023b4"
     end
     on_arm do
-      url "https://github.com/WWhaleFe/flockswitch-linux/releases/download/v2.8.0/flockswitch-linux-aarch64-2.8.0.tar.gz"
-      sha256 "0a3fb84911f7f48d9122b074c0254745169be764f75e641a8991fead9e7e1f25"
+      url "https://github.com/WWhaleFe/flockswitch-linux/releases/download/v2.9.0/flockswitch-linux-aarch64-2.9.0.tar.gz"
+      sha256 "5e4bfd7a370a2a2188ef0d64719755d55612951fc28a4b443b12c8228e8a7779"
     end
   end
 
