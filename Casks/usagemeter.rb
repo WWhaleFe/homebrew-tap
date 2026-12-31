@@ -1,6 +1,6 @@
 cask "usagemeter" do
-  version "3.4.0"
-  sha256 "0c2baceca2d70d7a3e747a5902083bc1ecb1ae800d80a55d918b12cde4a705d3"
+  version "3.5.0"
+  sha256 "033cffe54741df7fe14ec179031141af182c63bc435f9fa6f211a7bd5278b8a2"
 
   url "https://github.com/WWhaleFe/usagemeter/releases/download/v#{version}/UsageMeter-v#{version}.zip"
   name "UsageMeter"
